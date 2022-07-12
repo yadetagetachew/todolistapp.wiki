@@ -1,10 +1,10 @@
 
-***** Details**
+** Details**
 This sight will be a to do list application. Functionalities will include the ability to add, edit, and remove from your list. There will also be three separate sections for priority. 
 
 
 
-***** Feature Sets**
+** Feature Sets**
 
 *** JavaScript
 
